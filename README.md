@@ -47,3 +47,9 @@ remain unexpanded and adjacent to their root import.
 
 The template defaults to sbt 1.13.0, which is compatible with its build plugins.
 The `sbt_version` template parameter remains overridable.
+
+## Contributing to this template
+
+Use a descriptive title for pull requests to this template repository.
+A prefix such as `fix:` or `doc:` is optional. Individual commits do not need a prefix.
+Maintainers can edit the final commit subject when squash-merging.
